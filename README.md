@@ -8,11 +8,11 @@ M2 Reader is an offline reader for your own Mendeley library on iPad.
 
 You can try M2 Reader without a Mendeley account: choose "Try with sample papers" on the first screen.
 
-## LLM Helper API (optional, for Windows)
+## LLM Helper (optional, for Windows)
 
-M2's AI assistant works with your own Claude, OpenAI or Gemini API key. You can enter the key in M2 itself, or keep it on your own Windows PC and let M2 connect through that PC. For the second way you need LLM Helper API, a free companion program.
+M2's AI assistant works with your own Claude, OpenAI or Gemini API key. You can enter the key in M2 itself, or keep it on your own Windows PC and let M2 connect through that PC. For the second way you need LLM Helper, a free companion program.
 
-**[Download LLM Helper API for Windows](https://github.com/nesteagirl/m2-support/releases/latest)** (64-bit Windows; choose the .msi file under "Assets")
+**[Download LLM Helper for Windows](https://github.com/nesteagirl/m2-support/releases/latest)** (64-bit Windows; choose the .msi file under "Assets")
 
 1. Install it and open it. Windows may warn that the publisher is unknown, because the installer isn't signed yet. Only use the file from this page; its SHA-256 fingerprint is listed with the download.
 2. Choose "Add key" and enter your own API key. The AI company charges your account there for use.
@@ -26,11 +26,11 @@ M2 Reader is an independent app. It is not affiliated with or endorsed by Elsevi
 
 有问题或建议？请[提交 Issue](https://github.com/nesteagirl/m2-support/issues/new)。Issue 是公开的，请勿填写密码、API 密钥或个人信息。隐私政策见 [PRIVACY.md](PRIVACY.md)。
 
-### LLM Helper API（可选，Windows）
+### LLM Helper（可选，Windows）
 
-M2 的 AI 助手使用您自己的 Claude、OpenAI 或 Gemini API 密钥。您可以直接在 M2 中输入密钥，也可以将密钥保存在自己的 Windows 电脑上，通过免费配套程序 LLM Helper API 连接。
+M2 的 AI 助手使用您自己的 Claude、OpenAI 或 Gemini API 密钥。您可以直接在 M2 中输入密钥，也可以将密钥保存在自己的 Windows 电脑上，通过免费配套程序 LLM Helper 连接。
 
-**[下载 Windows 版 LLM Helper API](https://github.com/nesteagirl/m2-support/releases/latest)**（64 位 Windows；在“Assets”下选择 .msi 文件）
+**[下载 Windows 版 LLM Helper](https://github.com/nesteagirl/m2-support/releases/latest)**（64 位 Windows；在“Assets”下选择 .msi 文件）
 
 1. 安装并打开。安装程序尚未签名，Windows 可能会提示发布者未知。请只使用本页面提供的文件，其 SHA-256 指纹列在下载页面上。
 2. 选择“添加密钥”，输入您自己的 API 密钥。AI 公司会按用量向您的账户收费。
@@ -42,11 +42,11 @@ M2 的 AI 助手使用您自己的 Claude、OpenAI 或 Gemini API 密钥。您�
 
 有問題或建議？請[提交 Issue](https://github.com/nesteagirl/m2-support/issues/new)。Issue 是公開的，請勿填寫密碼、API 金鑰或個人資訊。隱私權政策見 [PRIVACY.md](PRIVACY.md)。
 
-### LLM Helper API（選用，Windows）
+### LLM Helper（選用，Windows）
 
-M2 的 AI 助理使用您自己的 Claude、OpenAI 或 Gemini API 金鑰。您可以直接在 M2 中輸入金鑰，也可以將金鑰保存在自己的 Windows 電腦上，透過免費配套程式 LLM Helper API 連接。
+M2 的 AI 助理使用您自己的 Claude、OpenAI 或 Gemini API 金鑰。您可以直接在 M2 中輸入金鑰，也可以將金鑰保存在自己的 Windows 電腦上，透過免費配套程式 LLM Helper 連接。
 
-**[下載 Windows 版 LLM Helper API](https://github.com/nesteagirl/m2-support/releases/latest)**（64 位元 Windows；在「Assets」下選擇 .msi 檔案）
+**[下載 Windows 版 LLM Helper](https://github.com/nesteagirl/m2-support/releases/latest)**（64 位元 Windows；在「Assets」下選擇 .msi 檔案）
 
 1. 安裝並開啟。安裝程式尚未簽署，Windows 可能會提示發行者不明。請只使用本頁面提供的檔案，其 SHA-256 指紋列在下載頁面上。
 2. 選擇「新增金鑰」，輸入您自己的 API 金鑰。AI 公司會依用量向您的帳戶收費。
