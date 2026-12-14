@@ -1,6 +1,6 @@
 # M2 Reader: Privacy Policy
 
-*Last updated: December 14, 2026*
+*Last updated: December 15, 2026*
 
 M2 Reader ("M2") is an offline reader for your own Mendeley library. It is an independent app and is not affiliated with or endorsed by Elsevier, Mendeley or Scopus.
 
@@ -15,9 +15,9 @@ Everything M2 keeps is stored only on your device: your library, PDFs, highlight
 | Service | When | What is sent |
 |---|---|---|
 | **Mendeley (Elsevier)** | When you sign in and each time M2 syncs | Your sign-in and the papers, notes and highlights you add or change, to your own Mendeley account. Mendeley's privacy policy applies. |
-| **Scopus / ScienceDirect (Elsevier)** | Only if you enter your own Scopus API key: when you search Scopus, when you add a paper from a search, and about once a week to look up how often your papers are cited | Your search words and filters, the DOIs of the papers in your library, your own API key (and institution token, if you entered one). Elsevier's privacy policy applies. |
+| **Scopus / ScienceDirect (Elsevier)** | Only if you enter your own Scopus API key: when you search Scopus, when Ask AI searches it for you, when you add a paper from a search, and about once a week to look up how often your papers are cited | Your search words and filters, or the ones the AI chose for your question; the DOIs of the papers in your library, your own API key (and institution token, if you entered one). Elsevier's privacy policy applies. |
 | **Unpaywall** (a non-profit service) | When you add a paper from a search and no PDF is available from Elsevier | Only the paper's DOI and the app's contact address. Nothing about you. |
-| **The AI service you choose**: Claude (Anthropic), OpenAI or Gemini (Google) | Only if you connect one under "AI assistant": when you use Ask AI. M2 asks for your agreement first | What you write in Ask AI; the titles, authors, journals, years, citation counts and abstracts of papers it finds; your folder names; and, when you ask about your own library, the titles and tags of your papers. With your own API key this goes directly to that service, together with the key. With LLM Helper it goes through your own Windows PC to Claude. Never your PDFs, notes, highlights or Mendeley sign-in. That service's privacy policy applies; with a free Gemini key, Google may use what is sent to improve its products. |
+| **The AI service you choose**: Claude (Anthropic), OpenAI or Gemini (Google) | Only if you connect one under "AI assistant": when you use Ask AI. M2 asks for your agreement first | What you write in Ask AI, and your research question if you entered one in the menu; the titles, authors, journals, years, citation counts and abstracts of papers it finds, with their journal ratings if you imported a ranking list; your folder names; and, when you ask about your own library, the titles and tags of your papers. With your own API key this goes directly to that service, together with the key. With LLM Helper, a companion program you set up on your own Windows PC with your own AI credentials, it goes through that PC to the service you set up there (Claude, OpenAI or Gemini), under your own account. Never your PDFs, notes, highlights or Mendeley sign-in. That service's privacy policy applies; with a free Gemini key, Google may use what is sent to improve its products. |
 | **OpenAlex** (a non-profit service) | When you use Ask AI | Only the DOIs of papers found, to look up their abstracts. Nothing about you. |
 
 **Listen** (reading aloud) uses your device's own speech engine. The text is not sent anywhere.
@@ -38,7 +38,7 @@ Questions about this policy: nesteaboy@hotmail.com
 
 M2 Reader（"M2"）是用于离线阅读您自己的 Mendeley 文献库的应用。它是独立应用，与 Elsevier、Mendeley 或 Scopus 无隶属或认可关系。
 
-**M2 不收集任何数据。** 开发者没有服务器、不做分析、不投放广告、不跟踪用户，也从不接收您的数据。您的文献、PDF、高亮、笔记和设置只保存在您的设备上。M2 只在您使用相关功能时，直接从您的设备连接以下服务：Mendeley（同步您自己的文献库）、Scopus/ScienceDirect（仅在您输入自己的 Scopus 密钥后：检索或添加文献时，以及约每周一次按 DOI 查询您文献的被引次数）、Unpaywall（添加文献时查找免费合法的 PDF，只发送文献的 DOI）、您选择的 AI 服务（Claude（Anthropic）、OpenAI 或 Gemini（Google），仅在您于“AI 助手”中同意并连接后使用“问 AI”时：发送您写的内容，所找到文献的标题、作者、期刊、年份、被引次数和摘要，您的文件夹名称；询问自己的文献库时还包括文献的标题和标签；使用自己的 API 密钥时直接发送给该服务，使用 LLM Helper 时经由您自己的电脑发送给 Claude；绝不发送 PDF、笔记、高亮或 Mendeley 登录信息；使用免费 Gemini 密钥时，Google 可能会将发送的内容用于改进其产品）、OpenAlex（使用“问 AI”时查找摘要，只发送文献的 DOI）。"朗读"使用设备自带的语音引擎，文字不会被发送。登录信息、Scopus 密钥和 AI 密钥保存在设备的安全存储中；退出登录会删除 M2 在设备上保存的全部内容。
+**M2 不收集任何数据。** 开发者没有服务器、不做分析、不投放广告、不跟踪用户，也从不接收您的数据。您的文献、PDF、高亮、笔记和设置只保存在您的设备上。M2 只在您使用相关功能时，直接从您的设备连接以下服务：Mendeley（同步您自己的文献库）、Scopus/ScienceDirect（仅在您输入自己的 Scopus 密钥后：检索或添加文献时、“问 AI”为您检索时（使用 AI 根据您的问题选择的检索词），以及约每周一次按 DOI 查询您文献的被引次数）、Unpaywall（添加文献时查找免费合法的 PDF，只发送文献的 DOI）、您选择的 AI 服务（Claude（Anthropic）、OpenAI 或 Gemini（Google），仅在您于“AI 助手”中同意并连接后使用“问 AI”时：发送您写的内容（包括您填写的研究课题），所找到文献的标题、作者、期刊、年份、被引次数和摘要（如您导入了期刊排名，还包括期刊评级），您的文件夹名称；询问自己的文献库时还包括文献的标题和标签；使用自己的 API 密钥时直接发送给该服务，使用 LLM Helper（您在自己的 Windows 电脑上用自己的 AI 凭据设置的配套程序）时，经由该电脑以您自己的账户发送给您在那里设置的服务（Claude、OpenAI 或 Gemini）；绝不发送 PDF、笔记、高亮或 Mendeley 登录信息；使用免费 Gemini 密钥时，Google 可能会将发送的内容用于改进其产品）、OpenAlex（使用“问 AI”时查找摘要，只发送文献的 DOI）。"朗读"使用设备自带的语音引擎，文字不会被发送。登录信息、Scopus 密钥和 AI 密钥保存在设备的安全存储中；退出登录会删除 M2 在设备上保存的全部内容。
 
 联系方式：nesteaboy@hotmail.com
 
@@ -46,6 +46,6 @@ M2 Reader（"M2"）是用于离线阅读您自己的 Mendeley 文献库的应用
 
 M2 Reader（「M2」）是用於離線閱讀您自己的 Mendeley 文獻庫的應用程式。它是獨立應用程式，與 Elsevier、Mendeley 或 Scopus 無隸屬或認可關係。
 
-**M2 不收集任何資料。** 開發者沒有伺服器、不做分析、不投放廣告、不追蹤使用者，也從不接收您的資料。您的文獻、PDF、醒目提示、筆記和設定只保存在您的裝置上。M2 只在您使用相關功能時，直接從您的裝置連線以下服務：Mendeley（同步您自己的文獻庫）、Scopus/ScienceDirect（僅在您輸入自己的 Scopus 金鑰後：檢索或新增文獻時，以及約每週一次依 DOI 查詢您文獻的被引次數）、Unpaywall（新增文獻時尋找免費合法的 PDF，只傳送文獻的 DOI）、您選擇的 AI 服務（Claude（Anthropic）、OpenAI 或 Gemini（Google），僅在您於「AI 助理」中同意並連接後使用「問 AI」時：傳送您寫的內容，所找到文獻的標題、作者、期刊、年份、被引次數和摘要，您的資料夾名稱；詢問自己的文獻庫時還包括文獻的標題和標籤；使用自己的 API 金鑰時直接傳送給該服務，使用 LLM Helper 時經由您自己的電腦傳送給 Claude；絕不傳送 PDF、筆記、醒目提示或 Mendeley 登入資訊；使用免費 Gemini 金鑰時，Google 可能會將傳送的內容用於改進其產品）、OpenAlex（使用「問 AI」時尋找摘要，只傳送文獻的 DOI）。「朗讀」使用裝置內建的語音引擎，文字不會被傳送。登入資訊、Scopus 金鑰和 AI 金鑰保存在裝置的安全儲存空間中；登出會刪除 M2 在裝置上保存的全部內容。
+**M2 不收集任何資料。** 開發者沒有伺服器、不做分析、不投放廣告、不追蹤使用者，也從不接收您的資料。您的文獻、PDF、醒目提示、筆記和設定只保存在您的裝置上。M2 只在您使用相關功能時，直接從您的裝置連線以下服務：Mendeley（同步您自己的文獻庫）、Scopus/ScienceDirect（僅在您輸入自己的 Scopus 金鑰後：檢索或新增文獻時、「問 AI」為您檢索時（使用 AI 根據您的問題選擇的檢索詞），以及約每週一次依 DOI 查詢您文獻的被引次數）、Unpaywall（新增文獻時尋找免費合法的 PDF，只傳送文獻的 DOI）、您選擇的 AI 服務（Claude（Anthropic）、OpenAI 或 Gemini（Google），僅在您於「AI 助理」中同意並連接後使用「問 AI」時：傳送您寫的內容（包括您填寫的研究課題），所找到文獻的標題、作者、期刊、年份、被引次數和摘要（如您匯入了期刊排名，還包括期刊評級），您的資料夾名稱；詢問自己的文獻庫時還包括文獻的標題和標籤；使用自己的 API 金鑰時直接傳送給該服務，使用 LLM Helper（您在自己的 Windows 電腦上用自己的 AI 憑證設定的配套程式）時，經由該電腦以您自己的帳戶傳送給您在那裡設定的服務（Claude、OpenAI 或 Gemini）；絕不傳送 PDF、筆記、醒目提示或 Mendeley 登入資訊；使用免費 Gemini 金鑰時，Google 可能會將傳送的內容用於改進其產品）、OpenAlex（使用「問 AI」時尋找摘要，只傳送文獻的 DOI）。「朗讀」使用裝置內建的語音引擎，文字不會被傳送。登入資訊、Scopus 金鑰和 AI 金鑰保存在裝置的安全儲存空間中；登出會刪除 M2 在裝置上保存的全部內容。
 
 聯絡方式：nesteaboy@hotmail.com
