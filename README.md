@@ -16,9 +16,9 @@ M2's AI assistant works with your own Claude, OpenAI or Gemini API key. You can 
 
 1. Install it and open it. Windows may warn that the publisher is unknown, because the installer isn't signed yet. Only use the file from this page; its SHA-256 fingerprint is listed with the download.
 2. Choose "Add key" and enter your own API key. The AI company charges your account there for use.
-3. Choose "Pair a tablet". In M2, open the menu → AI assistant → LLM Helper, and enter the address and code the PC shows.
+3. Choose "Add an app": the PC shows a QR code. In M2, open the menu → AI assistant → LLM Helper, tap "Agree and scan the code", and point the tablet's camera at it. The code works for 5 minutes; add each tablet the same way.
 
-The PC must be on, and the tablet must be able to reach it, for example on the same Wi-Fi. Your key is encrypted, stays on the PC and is sent only to the AI company it belongs to. The program checks the developer's app store (apps.agalica.com) for updates. Your M2 version must show "LLM Helper" under AI assistant (from 1.0.27; on Android, 1.0.26 calls it "My own computer").
+The PC must be on, and the tablet must be able to reach it, for example on the same Wi-Fi. Your key is encrypted, stays on the PC and is sent only to the AI company it belongs to. The program checks the developer's app store (apps.agalica.com) for updates. Needs M2 1.0.29 or newer on Android. On iPad, the M2 version that can scan the code is on its way to the App Store; tablets already paired with LLM Helper 1.0.4 keep working.
 
 M2 Reader is an independent app. It is not affiliated with or endorsed by Elsevier, Mendeley or Scopus.
 
@@ -34,9 +34,9 @@ M2 的 AI 助手使用您自己的 Claude、OpenAI 或 Gemini API 密钥。您�
 
 1. 安装并打开。安装程序尚未签名，Windows 可能会提示发布者未知。请只使用本页面提供的文件，其 SHA-256 指纹列在下载页面上。
 2. 选择“添加密钥”，输入您自己的 API 密钥。AI 公司会按用量向您的账户收费。
-3. 选择“配对平板”。在 M2 中打开菜单 → AI 助手 → LLM Helper，输入电脑上显示的地址和配对码。
+3. 选择“添加应用”，电脑会显示一个二维码。在 M2 中打开菜单 → AI 助手 → LLM Helper，点按“同意并扫描二维码”，用平板的摄像头对准它。二维码 5 分钟内有效；每台平板都按同样方式添加。
 
-电脑必须开机，且平板能够连接到它（例如在同一 Wi-Fi 下）。密钥经加密后保存在电脑上，只会发送给对应的 AI 公司。该程序会连接开发者的应用商店（apps.agalica.com）检查更新。需要 M2 1.0.27 或更高版本（Android 1.0.26 中该选项名为“我自己的电脑”）。
+电脑必须开机，且平板能够连接到它（例如在同一 Wi-Fi 下）。密钥经加密后保存在电脑上，只会发送给对应的 AI 公司。该程序会连接开发者的应用商店（apps.agalica.com）检查更新。Android 需要 M2 1.0.29 或更高版本。能扫描二维码的 iPad 版 M2 即将上架 App Store；已与 LLM Helper 1.0.4 配对的平板可继续使用。
 
 ## 繁體中文
 
@@ -50,6 +50,6 @@ M2 的 AI 助理使用您自己的 Claude、OpenAI 或 Gemini API 金鑰。您�
 
 1. 安裝並開啟。安裝程式尚未簽署，Windows 可能會提示發行者不明。請只使用本頁面提供的檔案，其 SHA-256 指紋列在下載頁面上。
 2. 選擇「新增金鑰」，輸入您自己的 API 金鑰。AI 公司會依用量向您的帳戶收費。
-3. 選擇「配對平板」。在 M2 中開啟選單 → AI 助理 → LLM Helper，輸入電腦上顯示的位址和配對碼。
+3. 選擇「新增應用程式」，電腦會顯示一個 QR 碼。在 M2 中開啟選單 → AI 助理 → LLM Helper，點選「同意並掃描 QR 碼」，用平板的相機對準它。QR 碼 5 分鐘內有效；每台平板都以同樣方式新增。
 
-電腦必須開機，且平板能夠連線到它（例如在同一 Wi-Fi 下）。金鑰經加密後保存在電腦上，只會傳送給對應的 AI 公司。該程式會連線開發者的應用程式商店（apps.agalica.com）檢查更新。需要 M2 1.0.27 或更新版本（Android 1.0.26 中該選項名為「我自己的電腦」）。
+電腦必須開機，且平板能夠連線到它（例如在同一 Wi-Fi 下）。金鑰經加密後保存在電腦上，只會傳送給對應的 AI 公司。該程式會連線開發者的應用程式商店（apps.agalica.com）檢查更新。Android 需要 M2 1.0.29 或更新版本。能掃描 QR 碼的 iPad 版 M2 即將上架 App Store；已與 LLM Helper 1.0.4 配對的平板可繼續使用。
