@@ -1,0 +1,17 @@
+{
+  "title": {
+    "en": "Before you summarize",
+    "zh-Hans": "总结之前",
+    "zh-Hant": "總結之前"
+  },
+  "elsevier": {
+    "en": "This PDF was downloaded from Elsevier using your Scopus/ScienceDirect access. Summarizing it will send the article’s text to your connected AI service.\n\nElsevier’s API terms, copyright terms, or your institutional license may not permit submitting downloaded articles to third-party AI tools. Proceeding without permission could breach those terms and potentially put your API or institutional access at risk. Please check your agreement and Elsevier’s terms to make sure you have the right to do so before continuing.",
+    "zh-Hans": "此 PDF 是通过您的 Scopus/ScienceDirect 访问权限从 Elsevier 下载的。总结该文献会将文章正文发送到您已连接的 AI 服务。\n\nElsevier 的 API 条款、版权条款或您的机构许可协议可能不允许将下载的文章提交给第三方 AI 工具。未经许可继续操作可能会违反相关条款，并可能影响您的 API 或机构访问权限。继续之前，请先核对您的协议和 Elsevier 条款，确认您有权这样做。",
+    "zh-Hant": "此 PDF 是透過您的 Scopus/ScienceDirect 存取權限從 Elsevier 下載的。總結該文獻會將文章內文傳送到您已連線的 AI 服務。\n\nElsevier 的 API 條款、版權條款或您的機構授權協議可能不允許將下載的文章提交給第三方 AI 工具。未經許可繼續操作可能會違反相關條款，並可能影響您的 API 或機構存取權限。繼續之前，請先確認您的協議與 Elsevier 條款，確保您有權這樣做。"
+  },
+  "semanticscholar": {
+    "en": "This PDF was downloaded through a link found via Semantic Scholar. Summarizing it will send the article’s text to your connected AI service.\n\nSemantic Scholar’s terms of use or the publisher’s license for this article may not permit submitting downloaded content to third-party AI tools. Proceeding without permission could go against those terms or the publisher’s copyright rules. Please check the applicable terms and the article’s license to make sure you have the right to do so before continuing.",
+    "zh-Hans": "此 PDF 是通过 Semantic Scholar 找到的链接下载的。总结该文献会将文章正文发送到您已连接的 AI 服务。\n\nSemantic Scholar 的使用条款或出版商对该文章的许可协议可能不允许将下载的内容提交给第三方 AI 工具。未经许可继续操作可能会不符合相关条款或出版商的版权规定。继续之前，请先核对适用条款及该文章的许可协议，确认您有权这样做。",
+    "zh-Hant": "此 PDF 是透過 Semantic Scholar 找到的連結下載的。總結該文獻會將文章內文傳送到您已連線的 AI 服務。\n\nSemantic Scholar 的使用條款或出版商對該文章的授權協議可能不允許將下載的內容提交給第三方 AI 工具。未經許可繼續操作可能會不符合相關條款或出版商的版權規定。繼續之前，請先確認適用條款及該文章的授權協議，確保您有權這樣做。"
+  }
+}
